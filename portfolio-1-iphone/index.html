@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Siphesihle Shongwe · Business IT Student &amp; Internship Candidate</title>
+<meta name="description" content="Portfolio of Siphesihle Shongwe, final-year Business Information Technology student at Limkokwing University of Creative Technology Eswatini. Open to internship from 1 Feb 2027.">
+<meta name="theme-color" content="#07060f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--g:rgba(255,255,255,.11);--gs:rgba(255,255,255,.2);--mu:rgba(255,255,255,.64);--v:#9a86ff;--p:#ff6fb1;--t:#2de2c8;--a:#ffbd6e;--ease:cubic-bezier(.2,.9,.25,1);--st:50px}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#050409;color:#fff;font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(55% 50% at 15% 15%,#3a22a855,transparent),radial-gradient(50% 50% at 90% 85%,#0e6d7a55,transparent),radial-gradient(40% 40% at 60% 10%,#a1236d33,transparent)}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--t);outline-offset:2px;border-radius:12px}
+.gl{background:var(--g);border:1px solid var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 34px rgba(0,0,0,.28)}
+/* desktop side panel */
+.side{position:fixed;left:6vw;top:50%;transform:translateY(-50%);width:min(32vw,430px);display:none}
+.side p.k{color:var(--t);font-weight:600;margin-bottom:14px}.side h1{font-size:clamp(44px,5vw,76px);line-height:1;letter-spacing:-.035em;font-weight:800;margin-bottom:20px}
+.side p{color:var(--mu);font-size:17px;max-width:38ch}.sb{display:flex;gap:10px;margin:26px 0 16px;flex-wrap:wrap}.hint{font-size:14px!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:16px;font-weight:600;border:1px solid var(--gs);background:var(--g);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);transition:transform .25s var(--ease)}
+.btn:active{transform:scale(.95)}.btn.pri{background:linear-gradient(135deg,#7c5cff,#ff6fb1);border-color:transparent;box-shadow:0 10px 30px #7c5cff55}
+.frame{position:fixed;inset:0}
+.phone{position:relative;width:100%;height:100%;overflow:hidden;background:#07060f;isolation:isolate}
+@media(min-width:521px){.frame{inset:auto;left:50%;top:50%;width:390px;height:844px;transform:translate(-50%,-50%) scale(var(--k,1))}
+.phone{border-radius:58px;box-shadow:0 0 0 9px #14121d,0 0 0 11px #35324a,0 50px 120px #000c,0 0 90px #7c5cff30}
+.isl{display:block!important}.sbar{display:flex!important}}
+@media(min-width:1100px){.side{display:block}.frame{left:64%}}
+/* wallpaper */
+.wp{position:absolute;inset:0;background:linear-gradient(165deg,#120a33,#2a0f4d 48%,#0a3a49);z-index:-1;overflow:hidden}
+.wp i{position:absolute;border-radius:50%;filter:blur(55px);opacity:.75;animation:fl 14s ease-in-out infinite alternate}
+.wp i:nth-child(1){width:300px;height:300px;background:#7c5cff;top:-60px;left:-80px}.wp i:nth-child(2){width:260px;height:260px;background:#ff5ea8;bottom:80px;right:-90px;animation-delay:-5s}.wp i:nth-child(3){width:240px;height:240px;background:#17cdb4;bottom:-70px;left:10%;animation-delay:-9s}
+@keyframes fl{to{transform:translate(50px,-70px) scale(1.2)}}
+.isl{display:none;position:absolute;top:11px;left:50%;transform:translateX(-50%);width:118px;height:34px;border-radius:20px;background:#000;z-index:90}
+.sbar{display:none;position:absolute;top:0;left:0;right:0;height:50px;padding:16px 32px 0 36px;justify-content:space-between;font-weight:600;font-size:15px;z-index:80;pointer-events:none}
+.sbar svg{height:12px;fill:#fff;margin-left:5px;vertical-align:middle}
+/* lock */
+.lock{position:absolute;inset:0;z-index:70;display:flex;flex-direction:column;align-items:center;padding:calc(var(--st) + 24px) 20px 26px;transition:transform .75s var(--ease),opacity .6s,filter .6s;touch-action:none;cursor:pointer;background:rgba(5,4,12,.28)}
+.lock.up{transform:translateY(-104%);opacity:0;filter:blur(8px);pointer-events:none}
+.lock .d{font-weight:600;font-size:18px;opacity:.9}.lock .t{font-size:92px;font-weight:700;letter-spacing:-.04em;line-height:1.02;background:linear-gradient(#fff,#ffffffb0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lock .who{margin-top:6px;color:var(--mu);font-size:15px}
+.nts{margin-top:auto;width:100%;display:grid;gap:9px}.nt{display:flex;gap:12px;padding:12px 14px;border-radius:22px;align-items:center;animation:ni .8s var(--ease) backwards}
+.nt:nth-child(1){animation-delay:.5s}.nt:nth-child(2){animation-delay:.7s}.nt:nth-child(3){animation-delay:.9s}
+@keyframes ni{from{opacity:0;transform:translateY(40px) scale(.94)}}
+.nt em{font-style:normal;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#7c5cff,#ff6fb1);font-size:20px;flex:none}.nt b{display:block;font-size:14px}.nt span{font-size:13px;color:var(--mu);line-height:1.3;display:block}
+.sw{margin:20px 0 6px;font-weight:500;color:var(--mu);animation:br 2.4s ease-in-out infinite}@keyframes br{50%{opacity:.4;transform:translateY(-5px)}}
+.lock .bar{width:134px;height:5px;border-radius:5px;background:#fff9}
+/* home */
+.home{position:absolute;inset:0;padding:calc(var(--st) + 8px) 16px 0;opacity:0;transform:scale(1.14);filter:blur(14px);transition:transform .9s var(--ease),opacity .7s,filter .7s}
+.home.on{opacity:1;transform:none;filter:none}.home.away{transform:scale(.92);filter:blur(10px);opacity:.5}
+.w{border-radius:26px;padding:16px;position:relative;overflow:hidden}
+.prof{display:flex;gap:14px;align-items:center;margin-bottom:12px}.prof img{width:72px;height:72px;border-radius:22px;object-fit:cover;border:2px solid #fff6}
+.prof b{display:block;font-size:20px;letter-spacing:-.02em}.prof span{display:block;color:var(--mu);font-size:13px;line-height:1.3}
+.pill{display:inline-flex;gap:6px;align-items:center;margin-top:7px;font-size:12px;font-weight:600;font-style:normal;padding:4px 10px;border-radius:20px;background:#2de2c826;color:#7ff5e0}.pill u{width:7px;height:7px;border-radius:50%;background:#2de2c8;animation:pu 1.8s infinite}@keyframes pu{50%{box-shadow:0 0 0 6px #2de2c800;opacity:.5}0%{box-shadow:0 0 0 0 #2de2c8aa}}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}.cal small{color:#ff7a8a;font-weight:700;font-size:12px}.cal b{display:block;font-size:46px;line-height:1;letter-spacing:-.04em}.cal span,.st span{font-size:12.5px;color:var(--mu);line-height:1.25;display:block}
+.st b{font-size:30px;letter-spacing:-.03em;line-height:1.1}.st div{display:flex;gap:14px;margin-bottom:6px}.st small{display:block;font-size:11.5px;color:var(--mu)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 8px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;font-weight:500}
+.on .ic{animation:pop .7s var(--ease) backwards;animation-delay:calc(var(--i)*60ms + .3s)}@keyframes pop{from{opacity:0;transform:scale(.3) translateY(30px)}}
+.ic i{width:62px;height:62px;border-radius:17px;display:grid;place-items:center;font-size:30px;font-style:normal;box-shadow:inset 0 1px 1px #fff7,0 8px 18px #0006;transition:transform .25s var(--ease)}.ic:active i{transform:scale(.88)}
+.dock{position:absolute;left:12px;right:12px;bottom:26px;height:84px;border-radius:32px;display:flex;justify-content:space-around;align-items:center;padding:0 8px}
+.dock .ic i{width:58px;height:58px}
+.hb{position:absolute;bottom:0;left:0;right:0;height:26px;z-index:100;display:grid;place-items:center;cursor:pointer;touch-action:none}.hb:after{content:"";width:134px;height:5px;border-radius:5px;background:#fffc}
+/* app window */
+.app{position:absolute;inset:0;z-index:50;background:rgba(9,7,22,.8);-webkit-backdrop-filter:blur(44px) saturate(170%);backdrop-filter:blur(44px) saturate(170%);overflow:hidden}
+.pg{position:absolute;inset:0;background:linear-gradient(160deg,#170e38,#0a0818 52%,#08242d)}
+.nb{position:absolute;top:0;left:0;right:0;z-index:3;padding:calc(var(--st) + 4px) 14px 10px;display:flex;align-items:center;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.pg.sm .nb{background:rgba(14,11,32,.6);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border-color:var(--gs)}
+.nb .tt{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none}.pg.sm .tt{opacity:1}
+.bk{padding:7px 14px 7px 10px;border-radius:20px;font-weight:600;font-size:14px;z-index:2}
+.sc{position:absolute;inset:0;overflow-y:auto;padding:calc(var(--st) + 54px) 16px 110px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.sc::-webkit-scrollbar{display:none}
+.lt{font-size:34px;font-weight:800;letter-spacing:-.035em;margin-bottom:14px}.sc h2{font-size:20px;letter-spacing:-.02em;margin:26px 0 10px}.sc h3{font-size:19px;letter-spacing:-.02em}
+.tp{color:#ffffffd0;margin-bottom:12px;font-size:15.5px}.card{border-radius:26px;padding:18px;margin-bottom:14px}.card small{color:var(--mu);font-size:12.5px;display:block}.card .org{color:var(--t);font-weight:600;display:block;margin:2px 0 8px}.card ul{padding-left:18px;color:#ffffffcc;font-size:14.5px}.card li{margin-bottom:5px}
+.hero{border-radius:30px;overflow:hidden;position:relative;height:360px;margin-bottom:16px}.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.hero .cap{position:absolute;left:10px;right:10px;bottom:10px;padding:12px 14px;border-radius:20px;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);background:#0a0818a0;border:1px solid var(--gs)}.hero b{display:block}.hero span{font-size:12.5px;color:var(--mu)}
+.grp{border-radius:24px;overflow:hidden}.rw{display:flex;gap:13px;padding:14px 16px;align-items:center;border-bottom:1px solid #ffffff17}.rw:last-child{border:0}.rw em{font-style:normal;font-size:22px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#ffffff1c;flex:none}.rw b{display:block;font-size:15px}.rw span{font-size:13px;color:var(--mu);line-height:1.3;display:block}
+.note{border-radius:20px;padding:14px 16px;font-size:13.5px;color:var(--mu);margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.chips i{font-style:normal;font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:14px;background:#ffffff1a;border:1px solid #ffffff1f}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -18px 10px;padding:0 18px;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}.strip img{height:150px;width:auto;border-radius:18px;scroll-snap-align:start;cursor:zoom-in;flex:none;background:#fff1}
+.pc{display:block;width:100%;text-align:left;border-radius:28px;overflow:hidden;margin-bottom:14px;transition:transform .3s var(--ease)}.pc:active{transform:scale(.97)}
+.pc .cv{height:150px;display:flex;align-items:flex-end;padding:16px;position:relative;font-size:56px}.pc .cv img{position:absolute;right:14px;bottom:-12px;height:150px;border-radius:14px 14px 0 0;box-shadow:0 10px 30px #0008;border:1px solid #fff4}.pc .bd{padding:14px 18px 16px}.pc b{display:block;font-size:19px;letter-spacing:-.02em}.pc span{color:var(--mu);font-size:13.5px}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 12px;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}.shots img{border-radius:18px;scroll-snap-align:center;cursor:zoom-in;flex:none;border:1px solid #fff3;height:210px}.shots.ph img{height:400px;border-radius:26px}
+.dh{margin:calc(-1*(var(--st) + 54px)) -16px 18px;padding:calc(var(--st) + 84px) 18px 22px}.dh .e{font-size:54px}.dh h1{font-size:30px;letter-spacing:-.03em;line-height:1.1;margin-top:6px}.dh span{color:#ffffffc0}
+.fl{list-style:none}.fl li{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #ffffff17;font-size:14.5px}.fl li:before{content:"✓";color:var(--t);font-weight:800}
+.cvp{border-radius:22px;overflow:hidden;cursor:zoom-in;margin-bottom:14px}.cvp img{display:block;width:100%}.bt{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bt .btn{padding:14px 10px}
+.pho{columns:2;column-gap:10px}.pho figure{break-inside:avoid;margin-bottom:10px;border-radius:20px;overflow:hidden;position:relative;cursor:zoom-in}.pho img{display:block;width:100%}.pho figcaption{position:absolute;left:6px;right:6px;bottom:6px;font-size:11px;line-height:1.25;padding:6px 9px;border-radius:12px;background:#0a0818a8;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cta{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 20px}.cta a,.cta button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:13px 0;border-radius:20px;font-size:12px;font-weight:600}.cta em{font-style:normal;font-size:22px}
+.ph{display:flex;gap:14px;align-items:center;margin-bottom:6px}.ph img{width:84px;height:84px;border-radius:26px;object-fit:cover}.ph b{font-size:24px;letter-spacing:-.03em;display:block}
+.lb{position:absolute;inset:0;z-index:95;background:rgba(3,2,10,.9);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);display:none;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--st) + 10px) 12px 40px;touch-action:pan-y}.lb.on{display:flex;animation:fi .35s var(--ease)}@keyframes fi{from{opacity:0;transform:scale(.94)}}
+.lb img{max-width:100%;max-height:74%;border-radius:18px;object-fit:contain;transition:opacity .2s}.lb p{margin-top:14px;font-size:13.5px;color:var(--mu);text-align:center;padding:0 14px}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:44px;height:44px;border-radius:50%;font-size:20px}.lb .x{top:calc(var(--st) + 4px);right:14px}.lb .pv{left:8px;top:50%}.lb .nx{right:8px;top:50%}
+.ban{position:absolute;left:10px;right:10px;top:calc(var(--st) + 4px);z-index:96;border-radius:24px;padding:12px 14px;display:flex;gap:12px;align-items:center;transform:translateY(-160%);transition:transform .7s var(--ease);text-align:left}.ban.on{transform:none}.ban em{font-style:normal;font-size:20px;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#7c5cff,#ff6fb1)}.ban b{display:block;font-size:14px}.ban span{font-size:12.5px;color:var(--mu)}
+.toast{position:absolute;left:50%;bottom:120px;transform:translate(-50%,30px);opacity:0;z-index:99;padding:10px 18px;border-radius:20px;font-weight:600;font-size:14px;transition:.4s var(--ease);pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){:root{--st:max(env(safe-area-inset-top),14px)}.lock .t{font-size:84px}.dock{bottom:max(env(safe-area-inset-bottom),20px)}}
+@media(max-height:700px) and (max-width:520px){.hero{height:280px}.ic i{width:56px;height:56px}.grid{gap:14px 6px}.lock .t{font-size:70px}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:24px">Siphesihle Shongwe, Business Information Technology student. Email <a href="mailto:shongwesiphesihle63@gmail.com">shongwesiphesihle63@gmail.com</a>. <a href="../cv/Siphesihle_Shongwe_CV.pdf">Download CV</a>.</p></noscript>
+<aside class="side">
+  <p class="k">Internship portfolio · 2027</p>
+  <h1>Siphesihle Shongwe</h1>
+  <p>Business Information Technology student at Limkokwing University of Creative Technology Eswatini. Tech lead, researcher and builder of real systems.</p>
+  <div class="sb"><a class="btn pri" href="../cv/Siphesihle_Shongwe_CV.pdf" download>Download CV</a><a class="btn" href="../portfolio-2-ios-scroll/">Scrolling version</a></div>
+  <p class="hint">Swipe up on the phone, or click it, to unlock.</p>
+</aside>
+<div class="frame" id="frame"><div class="phone" id="phone">
+  <div class="wp"><i></i><i></i><i></i></div>
+  <div class="isl"></div>
+  <div class="sbar"><span id="clk">9:41</span><span><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 26 12"><rect x="0" y="0" width="22" height="12" rx="3.5" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2"/><rect x="23" y="4" width="2" height="4" rx="1"/></svg></span></div>
+  <main class="home" id="home"></main>
+  <div class="app" id="app" hidden></div>
+  <div class="lb" id="lb"><button class="x gl" aria-label="Close">✕</button><button class="pv gl" aria-label="Previous">‹</button><button class="nx gl" aria-label="Next">›</button><img alt=""><p></p></div>
+  <button class="ban gl" id="ban" aria-label="Open contact"><em>💼</em><div><b>Siphesihle is open to work</b><span>Internship from 1 Feb 2027. Tap to get in touch.</span></div></button>
+  <div class="toast gl" id="toast"></div>
+  <div class="hb" id="hb" role="button" aria-label="Go home"></div>
+  <section class="lock" id="lock" tabindex="0" role="button" aria-label="Swipe up or press Enter to open">
+    <div class="d" id="ld"></div><div class="t" id="lt"></div><div class="who">Siphesihle Shongwe</div>
+    <div class="nts">
+      <div class="nt gl"><em>💼</em><div><b>Internship ready</b><span>Final-year BIT student, available 1 Feb – 30 Apr 2027</span></div></div>
+      <div class="nt gl"><em>📄</em><div><b>CV is ready to download</b><span>Open the CV app, then tap Download</span></div></div>
+      <div class="nt gl"><em>🚀</em><div><b>4 projects built</b><span>Inventory system, WordPress site, online store, Android app</span></div></div>
+    </div>
+    <div class="sw">Swipe up to open</div>
+  </section>
+</div></div>
+<script src="../content.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const A=D.a,U=p=>'../'+p,phone=$('#phone'),home=$('#home'),app=$('#app'),lock=$('#lock'),lb=$('#lb');
+const chips=a=>`<div class="chips">${a.map(x=>`<i>${x}</i>`).join('')}</div>`;
+const tel=D.phones[0][1];
+/* fit phone frame on desktop */
+function fit(){$('#frame').style.setProperty('--k',innerWidth>520?Math.min(1,(innerHeight-30)/844):1)}fit();addEventListener('resize',fit);
+/* clock */
+function clock(){const n=new Date();$('#clk').textContent=$('#lt').textContent=n.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});$('#ld').textContent=n.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}clock();setInterval(clock,20000);
+/* lightbox lists */
+const L={};D.exp.forEach(x=>L[x.org]=x.imgs.map(k=>[A(k),D.cap[k]]));D.projects.forEach(p=>L[p.id]=p.i.map(k=>[A(k),p.t+' · '+p.k]));L.photos=D.gal.map(k=>[A(k),D.cap[k]]);L.cv=[[A('cv-preview'),'Curriculum vitae of Siphesihle Shongwe']];
+let ll=[],li=0;
+function show(i){li=(i+ll.length)%ll.length;const im=$('img',lb);im.style.opacity=0;im.src=ll[li][0];im.alt=ll[li][1];im.onload=()=>im.style.opacity=1;$('p',lb).textContent=ll[li][1]+(ll.length>1?`  (${li+1}/${ll.length})`:'');$('.pv',lb).style.display=$('.nx',lb).style.display=ll.length>1?'':'none'}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lb]');if(!t)return;const[k,i]=t.dataset.lb.split('|');ll=L[k];lb.classList.add('on');show(+i)});
+$('.x',lb).onclick=()=>lb.classList.remove('on');$('.pv',lb).onclick=()=>show(li-1);$('.nx',lb).onclick=()=>show(li+1);
+let sx=0;lb.addEventListener('pointerdown',e=>sx=e.clientX);lb.addEventListener('pointerup',e=>{const d=e.clientX-sx;if(Math.abs(d)>55&&ll.length>1)show(li+(d<0?1:-1))});
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)}
+/* apps */
+const APPS=[
+['about','About','👋','#7c5cff,#4d7cff'],['journey','Journey','💼','#2f80ed,#00c6ff'],['projects','Projects','🚀','#ff5ea8,#ff8a5c'],['skills','Skills','⚡','#ffb347,#ff7e5f'],
+['edu','Education','🎓','#a855f7,#6366f1'],['photos','Photos','🖼️','#11c9b0,#2de2a0'],['cv','CV','📄','#ef4444,#f97316'],['contact','Contact','💬','#22c55e,#10b981']];
+const V={
+about:()=>`<h1 class="lt">About</h1><div class="hero gl"><img src="${A('portrait-2')}" alt="Siphesihle Shongwe wearing a charcoal blazer and sunglasses"><div class="cap"><b>${D.name}</b><span>${D.role} · ${D.uni}</span></div></div>${D.about.map(p=>`<p class="tp">${p}</p>`).join('')}<h2>Why hire Siphesihle</h2><div class="grp gl">${D.why.map(w=>`<div class="rw"><em>${w[0]}</em><div><b>${w[1]}</b><span>${w[2]}</span></div></div>`).join('')}</div><p class="note gl">${D.fun}</p>`,
+journey:()=>`<h1 class="lt">Journey</h1>${D.exp.map(x=>`<div class="card gl"><small>${x.when}</small><h3>${x.role}</h3><span class="org">${x.org}</span><ul>${x.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="strip">${x.imgs.map((k,i)=>`<img loading="lazy" src="${A(k)}" alt="${D.cap[k]}" data-lb="${x.org}|${i}">`).join('')}</div><small>${x.ref}</small></div>`).join('')}`,
+projects:()=>`<h1 class="lt">Projects</h1>${D.projects.map((p,i)=>`<button class="pc gl" data-p="${i}"><div class="cv" style="background:linear-gradient(135deg,${p.c[0]},${p.c[1]})">${p.e}<img src="${A(p.i[p.phone?1:0])}" alt="" ${p.phone?'':'style="height:120px;right:-30px"'}></div><div class="bd"><b>${p.t}</b><span>${p.k}</span>${chips(p.s.slice(0,3))}</div></button>`).join('')}`,
+skills:()=>`<h1 class="lt">Skills</h1>${D.skills.map(g=>`<div class="card gl"><h3>${g[1]} ${g[0]}</h3>${chips(g[2])}</div>`).join('')}`,
+edu:()=>`<h1 class="lt">Education</h1><div class="card gl"><small>${D.edu.when}</small><h3>${D.edu.title}</h3><span class="org">${D.edu.org}</span><p class="tp" style="margin:0">Majoring in Business Information Technology, where technology meets how organisations actually work.</p></div><h2>What I study</h2><div class="card gl">${chips(D.edu.areas)}</div><h2>Internship placement</h2><a class="rw gl" style="border-radius:22px" href="${U(D.letter)}" target="_blank" rel="noopener"><em>🎓</em><div><b>Official request letter</b><span>Limkokwing LEAP Internship Office · 1 Feb – 30 Apr 2027, with university insurance cover</span></div></a><h2>References</h2><div class="grp gl">${D.refs.map(r=>`<div class="rw"><em>⭐</em><div><b>${r[0]}</b><span>${r[1]}</span></div></div>`).join('')}</div><p class="note gl">Contact details for referees are available on request.</p>`,
+photos:()=>`<h1 class="lt">Photos</h1><div class="pho">${D.gal.map((k,i)=>`<figure data-lb="photos|${i}"><img loading="lazy" src="${A(k)}" alt="${D.cap[k]}"><figcaption>${D.cap[k]}</figcaption></figure>`).join('')}</div>`,
+cv:()=>`<h1 class="lt">CV</h1><div class="cvp gl" data-lb="cv|0"><img src="${A('cv-preview')}" alt="Preview of Siphesihle Shongwe's CV"></div><div class="bt"><a class="btn pri" href="${U(D.cv)}" download>Download CV</a><a class="btn" href="${U(D.cv)}" target="_blank" rel="noopener">Open PDF</a></div><p class="note gl">Tap the preview to zoom. The PDF is one page and ready to attach to an application.</p>`,
+contact:()=>`<h1 class="lt">Contact</h1><div class="card gl"><div class="ph"><img src="${A('avatar')}" alt=""><div><b>${D.first}</b><span class="tp">${D.avail}</span></div></div></div><div class="cta"><a class="gl" href="tel:${tel}"><em>📞</em>Call</a><a class="gl" href="${D.wa}" target="_blank" rel="noopener"><em>💬</em>WhatsApp</a><a class="gl" href="mailto:${D.email}"><em>✉️</em>Email</a><a class="gl" href="https://maps.google.com/?q=${encodeURIComponent(D.loc)}" target="_blank" rel="noopener"><em>📍</em>Map</a></div><div class="grp gl"><a class="rw" href="mailto:${D.email}"><em>✉️</em><div><b>${D.email}</b><span>Email</span></div></a>${D.phones.map(p=>`<a class="rw" href="tel:${p[1]}"><em>📞</em><div><b>${p[0]}</b><span>Mobile</span></div></a>`).join('')}<div class="rw"><em>📍</em><div><b>${D.loc}</b><span>Based in Mbabane</span></div></div></div><p class="note gl">Thank you for your time. I would love to bring my energy and skills to your team.</p>`
+};
+function detail(i){const p=D.projects[i];return`<div class="dh" style="background:linear-gradient(160deg,${p.c[0]},${p.c[1]})"><div class="e">${p.e}</div><h1>${p.t}</h1><span>${p.k}</span></div>${chips(p.s)}<p class="tp" style="margin-top:14px">${p.b}</p><h2>Key features</h2><ul class="fl">${p.f.map(f=>`<li>${f}</li>`).join('')}</ul><h2>Screens</h2><div class="shots ${p.phone?'ph':''}">${p.i.map((k,j)=>`<img loading="lazy" src="${A(k)}" alt="${p.t} screen ${j+1}" data-lb="${p.id}|${j}">`).join('')}</div>`}
+/* navigation stack */
+let stack=[],busy=0;
+function page(html,title,back){const s=document.createElement('section');s.className='pg';s.innerHTML=`<header class="nb"><button class="bk gl">‹ ${back}</button><span class="tt">${title}</span></header><div class="sc">${html}</div>`;const sc=$('.sc',s);sc.addEventListener('scroll',()=>s.classList.toggle('sm',sc.scrollTop>40),{passive:true});$('.bk',s).onclick=pop;app.append(s);return s}
+function push(html,title,back){const prev=stack[stack.length-1],s=page(html,title,back);stack.push(s);s.animate([{transform:'translateX(100%)'},{transform:'none'}],{duration:480,easing:'cubic-bezier(.2,.9,.25,1)'});prev.animate([{transform:'none',opacity:1},{transform:'translateX(-26%)',opacity:.4}],{duration:480,easing:'cubic-bezier(.2,.9,.25,1)',fill:'forwards'})}
+function pop(){if(stack.length<2)return closeApp();const s=stack.pop(),prev=stack[stack.length-1];prev.getAnimations().forEach(a=>a.cancel());prev.animate([{transform:'translateX(-26%)',opacity:.4},{transform:'none',opacity:1}],{duration:400,easing:'ease-out'});s.animate([{transform:'none'},{transform:'translateX(100%)'}],{duration:400,easing:'ease-out',fill:'forwards'}).onfinish=()=>s.remove()}
+function openApp(k,el){if(busy||app.hidden===false)return;busy=1;const r=el.getBoundingClientRect(),p=phone.getBoundingClientRect(),s=p.width/phone.offsetWidth,W=phone.offsetWidth;
+app.innerHTML='';stack=[];const a=APPS.find(x=>x[0]===k),s0=page(V[k](),a[1],'Home');stack.push(s0);
+if(k==='projects')$$('[data-p]',s0).forEach(b=>b.onclick=()=>push(detail(+b.dataset.p),D.projects[+b.dataset.p].t,'Projects'));
+const cx=(r.left+r.width/2-p.left)/s,cy=(r.top+r.height/2-p.top)/s;app.style.transformOrigin=`${cx}px ${cy}px`;app.hidden=false;home.classList.add('away');
+app.animate([{transform:`scale(${r.width/s/W})`,borderRadius:'18px',opacity:.3},{transform:'none',borderRadius:'0px',opacity:1}],{duration:560,easing:'cubic-bezier(.2,.9,.25,1)'}).onfinish=()=>busy=0}
+function closeApp(){if(app.hidden||busy)return;busy=1;lb.classList.remove('on');home.classList.remove('away');const o=app.style.transformOrigin;
+const an=app.animate([{transform:'none',opacity:1,borderRadius:'0px'},{transform:'scale(.12)',opacity:0,borderRadius:'30px'}],{duration:420,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});an.onfinish=()=>{app.hidden=true;an.cancel();app.innerHTML='';busy=0}}
+/* home */
+home.innerHTML=`<div class="w prof gl"><img src="${A('avatar')}" alt="Portrait of Siphesihle Shongwe"><div><b>${D.name}</b><span>Business Information Technology<br>Limkokwing Eswatini</span><i class="pill"><u></u>Open to internship</i></div></div>
+<div class="r2"><div class="w cal gl"><small>MON</small><b>1</b><span>February 2027<br>Internship starts</span></div><div class="w st gl"><div><span><b>4</b><small>projects</small></span><span><b>2</b><small>roles</small></span></div><span>20+ months in Enactus, 2+ months as Tech Lead</span></div></div>
+<div class="grid">${APPS.map((a,i)=>`<button class="ic" style="--i:${i}" data-k="${a[0]}" aria-label="${a[1]}"><i style="background:linear-gradient(145deg,${a[3].split(',')[0]},${a[3].split(',')[1]})">${a[2]}</i>${a[1]}</button>`).join('')}</div>
+<nav class="dock gl"><a class="ic" style="--i:8" href="tel:${tel}" aria-label="Call"><i style="background:linear-gradient(145deg,#34d399,#16a34a)">📞</i></a><a class="ic" style="--i:9" href="${D.wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><i style="background:linear-gradient(145deg,#4ade80,#15803d)">💬</i></a><a class="ic" style="--i:10" href="mailto:${D.email}" aria-label="Email"><i style="background:linear-gradient(145deg,#38bdf8,#2563eb)">✉️</i></a><a class="ic" style="--i:11" href="${U(D.cv)}" download aria-label="Download CV"><i style="background:linear-gradient(145deg,#f87171,#dc2626)">⬇️</i></a></nav>`;
+$$('.grid .ic').forEach(b=>b.onclick=()=>openApp(b.dataset.k,$('i',b)));
+$('#ban').onclick=()=>{$('#ban').classList.remove('on');openApp('contact',$('[data-k=contact] i'))};
+/* lock / unlock */
+let y0=0,dy=0,drag=0;
+function unlock(){lock.style.transform='';lock.classList.add('up');home.classList.add('on');setTimeout(()=>$('#ban').classList.add('on'),1500);setTimeout(()=>$('#ban').classList.remove('on'),6200)}
+lock.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;drag=1;lock.setPointerCapture(e.pointerId);lock.style.transition='none'});
+lock.addEventListener('pointermove',e=>{if(!drag)return;dy=Math.min(0,e.clientY-y0);lock.style.transform=`translateY(${dy}px)`;lock.style.opacity=1+dy/520});
+lock.addEventListener('pointerup',()=>{drag=0;lock.style.transition='';lock.style.opacity='';if(dy<-90||Math.abs(dy)<8)unlock();else lock.style.transform=''});
+lock.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();unlock()}});lock.focus({preventScroll:true});
+/* home indicator: tap or swipe up to go home */
+let hy=0;const hb=$('#hb');hb.addEventListener('pointerdown',e=>{hy=e.clientY;hb.setPointerCapture(e.pointerId)});hb.addEventListener('pointerup',e=>{if(e.clientY-hy<-40||Math.abs(e.clientY-hy)<6)closeApp()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.contains('on')?lb.classList.remove('on'):pop()}});
+</script>
+</body>
+</html>
